@@ -124,6 +124,18 @@
     "notes": "HTTP 403"
   },
   {
+    "domain": "bit.do",
+    "origin": "shortener",
+    "last_status": "dns_error",
+    "last_checked_at": "2026-11-22",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://bit.do/"
+    ],
+    "notes": "Auto-demoted after 3 consecutive months of review (timeout)"
+  },
+  {
     "domain": "bitly.kr",
     "origin": "shortener",
     "last_status": "403",
@@ -417,6 +429,18 @@
     "last_status": "404",
     "last_checked_at": "2026-10-01",
     "notes": "HTTP 404"
+  },
+  {
+    "domain": "go.sony.tw",
+    "origin": "shortener",
+    "last_status": "404",
+    "last_checked_at": "2026-11-22",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
     "domain": "go.usa.gov",
@@ -1542,6 +1566,18 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "Auto-demoted after 3 consecutive months of review (connect_error)"
+  },
+  {
+    "domain": "zi.ma",
+    "origin": "shortener",
+    "last_status": "dns_error",
+    "last_checked_at": "2026-11-22",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
     "domain": "zxc.li",

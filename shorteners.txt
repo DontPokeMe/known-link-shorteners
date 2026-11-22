@@ -172,7 +172,6 @@ bigfi.sh
 biggo.tw
 biibly.com
 binged.it
-bit.do
 bit.ly
 bitly.com
 bitly.is
@@ -494,7 +493,6 @@ go.qb.by
 go.rebel.pl
 go.shell.com
 go.shr.lc
-go.sony.tw
 go.tinder.com
 go.ustwo.games
 go.vic.gov.au
@@ -635,6 +633,7 @@ kkc.tech
 kkday.me
 kkne.ws
 kkstre.am
+kl.am
 kl.ik.my
 kli.cx
 klmf.ly
@@ -755,6 +754,7 @@ michmed.org
 migre.me
 minify.link
 minilink.io
+miniurl.com
 mitsha.re
 mklnd.com
 mm.rog.gg
@@ -841,6 +841,7 @@ offerup.co
 offf.to
 offs.ec
 okt.to
+om.ly
 omni.ag
 on.bcg.com
 on.bp.com
@@ -913,6 +914,7 @@ pojonews.co
 politi.co
 popm.ch
 posh.mk
+posted.at
 pplx.ai
 ppt.cc
 ppurl.io
@@ -972,6 +974,7 @@ refini.tv
 regmovi.es
 reline.cc
 relink.asia
+relink.fr
 rem.ax
 renew.ge
 replug.link
@@ -1067,6 +1070,7 @@ shorturl.at
 shorturl.com
 shorturl.gg
 shrinkme.io
+shrt.in
 shrtm.nu
 sht.moe
 shutr.bz
@@ -1425,7 +1429,6 @@ zdrive.li
 zdsk.co
 zecz.ec
 zeep.ly
-zi.ma
 ziadi.co
 zip.net
 zipurl.fr
