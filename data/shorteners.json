@@ -11,17 +11,6 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
-    "domain": "02faq.com",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-02-20",
-    "source": "internal",
-    "evidence": [
-      "https://github.com/PeterDaveHello/url-shorteners"
-    ],
-    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
-  },
-  {
     "domain": "0a.sk",
     "type": "shortener",
     "status": "active",
@@ -9909,17 +9898,6 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
-    "domain": "petrobr.as",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-02-20",
-    "source": "internal",
-    "evidence": [
-      "https://github.com/PeterDaveHello/url-shorteners"
-    ],
-    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
-  },
-  {
     "domain": "pew.org",
     "type": "shortener",
     "status": "active",
@@ -11769,6 +11747,19 @@
       "https://short.link/"
     ],
     "notes": "Auto-demoted after 3 consecutive months of review (526)"
+  },
+  {
+    "domain": "short.to",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-11-29",
+    "source": "internal",
+    "evidence": [
+      "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/urlshortener-onlydomains.txt",
+      "https://raw.githubusercontent.com/sambokai/ShortURL-Services-List/master/shorturl-services-list.csv",
+      "https://raw.githubusercontent.com/timleland/url-shorteners/master/list.txt"
+    ],
+    "notes": "Auto-ingested: 2 model(s) agree on shortener (confidence 0.95, models: llama3.1:8b, qwen2.5:7b). Pending human review."
   },
   {
     "domain": "shorten-url.com",

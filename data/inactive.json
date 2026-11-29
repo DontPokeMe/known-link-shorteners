@@ -1,5 +1,17 @@
 [
   {
+    "domain": "02faq.com",
+    "origin": "shortener",
+    "last_status": "dns_error",
+    "last_checked_at": "2026-11-29",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+  },
+  {
     "domain": "1drv.ms",
     "origin": "shortener",
     "last_status": "404",
@@ -898,6 +910,18 @@
     "origin": "shortener",
     "last_status": "dns_error",
     "last_checked_at": "2026-11-08",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+  },
+  {
+    "domain": "petrobr.as",
+    "origin": "shortener",
+    "last_status": "dns_error",
+    "last_checked_at": "2026-11-29",
     "added_at": "2026-02-20",
     "source": "internal",
     "evidence": [

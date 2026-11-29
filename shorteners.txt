@@ -3,7 +3,6 @@
 # Hand-added lines are adopted into data/shorteners.json on the next run.
 
 0.gp
-02faq.com
 0a.sk
 101.gg
 126.am
@@ -893,7 +892,6 @@ pe.ga
 pens.pe
 peoplem.ag
 pesc.pw
-petrobr.as
 pew.org
 pewrsr.ch
 pg3d.app
@@ -1060,6 +1058,7 @@ short.cm
 short.gy
 short.io
 short.link
+short.to
 shorten-url.com
 shorten.ee
 shorten.so
