@@ -1,114 +1,370 @@
 [
   {
-    "domain": "abelinc.me",
+    "domain": "1un.fr",
     "origin": "shortener",
     "consecutive_review_count": 1,
-    "first_flagged_at": "2026-10-01",
+    "first_flagged_at": "2026-12-01",
+    "last_status": "500",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "7oi.de",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "connect_error",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "al.st",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
     "last_status": "timeout",
-    "last_checked_at": "2026-10-01"
+    "last_checked_at": "2026-12-01"
   },
   {
     "domain": "amzn.pw",
     "origin": "shortener",
-    "consecutive_review_count": 1,
+    "consecutive_review_count": 2,
     "first_flagged_at": "2026-10-01",
     "last_status": "timeout",
-    "last_checked_at": "2026-10-01"
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "brief.ly",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "chts.tw",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "dwz.tax",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "faturl.com",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
   },
   {
     "domain": "fb.me",
     "origin": "shortener",
-    "consecutive_review_count": 1,
+    "consecutive_review_count": 2,
     "first_flagged_at": "2026-10-01",
     "last_status": "400",
-    "last_checked_at": "2026-10-01"
+    "last_checked_at": "2026-12-01"
   },
   {
     "domain": "fb.watch",
     "origin": "shortener",
-    "consecutive_review_count": 1,
+    "consecutive_review_count": 2,
     "first_flagged_at": "2026-10-01",
     "last_status": "400",
-    "last_checked_at": "2026-10-01"
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "fetnet.tw",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "fly2.ws",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "geti.in",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "go.btwrdn.co",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "526",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "go.qb.by",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "521",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "goo.gl",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "400",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "hoy.kr",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "htn.to",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "204",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "ity.im",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "link.ac",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "links2.me",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "lnk.direct",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "526",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "lnkiy.in",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
   },
   {
     "domain": "m.me",
     "origin": "shortener",
-    "consecutive_review_count": 1,
+    "consecutive_review_count": 2,
     "first_flagged_at": "2026-10-01",
     "last_status": "400",
-    "last_checked_at": "2026-10-01"
+    "last_checked_at": "2026-12-01"
   },
   {
-    "domain": "mysp.ac",
+    "domain": "merky.de",
     "origin": "shortener",
     "consecutive_review_count": 1,
-    "first_flagged_at": "2026-10-01",
+    "first_flagged_at": "2026-12-01",
     "last_status": "timeout",
-    "last_checked_at": "2026-10-01"
+    "last_checked_at": "2026-12-01"
   },
   {
-    "domain": "name.ly",
+    "domain": "minify.link",
     "origin": "shortener",
     "consecutive_review_count": 1,
-    "first_flagged_at": "2026-10-01",
-    "last_status": "500",
-    "last_checked_at": "2026-10-01"
+    "first_flagged_at": "2026-12-01",
+    "last_status": "523",
+    "last_checked_at": "2026-12-01"
   },
   {
-    "domain": "rdcu.be",
+    "domain": "notlong.com",
     "origin": "shortener",
-    "consecutive_review_count": 2,
-    "first_flagged_at": "2026-09-01",
-    "last_status": "202",
-    "last_checked_at": "2026-10-01"
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "on.ft.com",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "400",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "onepl.us",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "oow.pw",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "400",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "oyn.at",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "410",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "po.st",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "redir.ec",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "500",
+    "last_checked_at": "2026-12-01"
   },
   {
     "domain": "redir.is",
     "origin": "shortener",
-    "consecutive_review_count": 1,
+    "consecutive_review_count": 2,
     "first_flagged_at": "2026-10-01",
     "last_status": "connect_error",
-    "last_checked_at": "2026-10-01"
+    "last_checked_at": "2026-12-01"
   },
   {
-    "domain": "sht.moe",
-    "origin": "shortener",
-    "consecutive_review_count": 2,
-    "first_flagged_at": "2026-09-01",
-    "last_status": "530",
-    "last_checked_at": "2026-10-01"
-  },
-  {
-    "domain": "sincere.ly",
-    "origin": "shortener",
-    "consecutive_review_count": 2,
-    "first_flagged_at": "2026-09-01",
-    "last_status": "timeout",
-    "last_checked_at": "2026-10-01"
-  },
-  {
-    "domain": "soo.gd",
-    "origin": "shortener",
-    "consecutive_review_count": 2,
-    "first_flagged_at": "2026-09-01",
-    "last_status": "502",
-    "last_checked_at": "2026-10-01"
-  },
-  {
-    "domain": "to.ly",
+    "domain": "rip.to",
     "origin": "shortener",
     "consecutive_review_count": 1,
-    "first_flagged_at": "2026-10-01",
-    "last_status": "502",
-    "last_checked_at": "2026-10-01"
+    "first_flagged_at": "2026-12-01",
+    "last_status": "409",
+    "last_checked_at": "2026-12-01"
   },
   {
-    "domain": "zi.ma",
+    "domain": "s.coop",
     "origin": "shortener",
     "consecutive_review_count": 1,
-    "first_flagged_at": "2026-10-01",
+    "first_flagged_at": "2026-12-01",
+    "last_status": "526",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "shiny.link",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "connect_error",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "short.link",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "521",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "small.cat",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
     "last_status": "timeout",
-    "last_checked_at": "2026-10-01"
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "thatis.me",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "tl.gd",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "trkr.ws",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "ul.to",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "wbze.de",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "410",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "wf0.xin",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "timeout",
+    "last_checked_at": "2026-12-01"
+  },
+  {
+    "domain": "zurl.ir",
+    "origin": "shortener",
+    "consecutive_review_count": 1,
+    "first_flagged_at": "2026-12-01",
+    "last_status": "503",
+    "last_checked_at": "2026-12-01"
   }
 ]
