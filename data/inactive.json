@@ -19,6 +19,18 @@
     "notes": "HTTP 404"
   },
   {
+    "domain": "1o2.ir",
+    "origin": "shortener",
+    "last_status": "404",
+    "last_checked_at": "2026-12-06",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+  },
+  {
     "domain": "1shop.io",
     "origin": "shortener",
     "last_status": "404",

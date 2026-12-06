@@ -82,6 +82,7 @@ ex9.co
 ezurl.cc
 fff.re
 filz.fr
+fnk.es
 foe.hn
 freze.it
 fur.ly
@@ -97,6 +98,7 @@ hex.io
 hide.my
 hjkl.fr
 hover.com
+href.in
 hugeurl.com
 i-2.co
 idek.net
@@ -191,9 +193,15 @@ sharetabs.com
 short.cc
 short.ie
 short.pk
+shoturl.us
+shrt.st
 shy.si
 sicax.net
+simurl.com
 sk.gy
+smll.co
+snsw.us
+spedr.com
 sq6.ru
 surl.me
 tabzi.com
