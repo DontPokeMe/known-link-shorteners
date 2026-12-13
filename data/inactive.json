@@ -103,6 +103,18 @@
     "notes": "HTTP 404"
   },
   {
+    "domain": "bit.do",
+    "origin": "shortener",
+    "last_status": "dns_error",
+    "last_checked_at": "2026-12-13",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://bit.do/"
+    ],
+    "notes": "Auto-demoted after 3 consecutive months of review (timeout)"
+  },
+  {
     "domain": "bitly.lc",
     "origin": "shortener",
     "last_status": "dns_error",
@@ -113,6 +125,18 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "DNS resolution failed"
+  },
+  {
+    "domain": "bom.so",
+    "origin": "shortener",
+    "last_status": "dns_error",
+    "last_checked_at": "2026-12-13",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
     "domain": "bzh.me",
@@ -329,6 +353,18 @@
     "last_status": "404",
     "last_checked_at": "2026-12-01",
     "notes": "HTTP 404"
+  },
+  {
+    "domain": "hi.kktv.to",
+    "origin": "shortener",
+    "last_status": "dns_error",
+    "last_checked_at": "2026-12-13",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
     "domain": "ht.ly",
@@ -577,6 +613,18 @@
     "last_status": "404",
     "last_checked_at": "2026-12-01",
     "notes": "HTTP 404"
+  },
+  {
+    "domain": "neti.cc",
+    "origin": "shortener",
+    "last_status": "404",
+    "last_checked_at": "2026-12-13",
+    "added_at": "2026-12-01",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/DontPokeMe/known-link-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
   },
   {
     "domain": "netm.ag",
