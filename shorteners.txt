@@ -271,7 +271,6 @@ cle.clinic
 cli.gs
 cli.re
 click.google-analytics.com
-click.linksynergy.com
 clickmeter.com
 clicky.me
 clk.ink
@@ -361,7 +360,6 @@ dv.gd
 dvrv.ai
 dw.com
 dwarfurl.com
-dwz.tax
 dxc.to
 dy.fi
 dy.si
@@ -1013,7 +1011,6 @@ rip.city
 rip.to
 ritea.id
 rizy.ir
-rlu.ru
 rnm.me
 ro.blox.com
 rog.gg
@@ -1304,6 +1301,7 @@ u.to
 u1.mnge.co
 ua.rog.gg
 uafly.co
+ub0.cc
 ubm.io
 ubnt.link
 ubr.to
@@ -1334,9 +1332,11 @@ url.cy
 url.ie
 url5.org
 urla.ru
+urlbrief.com
 urlgeni.us
 urli.ai
 urlify.cn
+urlkr.com
 urlr.me
 urls.fr
 urluno.com

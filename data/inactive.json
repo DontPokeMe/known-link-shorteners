@@ -153,6 +153,18 @@
     "notes": "HTTP 403"
   },
   {
+    "domain": "click.linksynergy.com",
+    "origin": "tracking",
+    "last_status": "404",
+    "last_checked_at": "2026-12-20",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://www.linksynergy.com/"
+    ],
+    "notes": "LinkShare / Rakuten affiliate tracking"
+  },
+  {
     "domain": "clr.tax",
     "origin": "shortener",
     "last_status": "404",
@@ -229,6 +241,18 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "HTTP 403"
+  },
+  {
+    "domain": "dwz.tax",
+    "origin": "shortener",
+    "last_status": "dns_error",
+    "last_checked_at": "2026-12-20",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
     "domain": "etp.tw",
@@ -774,6 +798,18 @@
     "last_status": "403",
     "last_checked_at": "2026-12-01",
     "notes": "HTTP 403"
+  },
+  {
+    "domain": "rlu.ru",
+    "origin": "shortener",
+    "last_status": "403",
+    "last_checked_at": "2026-12-20",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
     "domain": "rly.pt",

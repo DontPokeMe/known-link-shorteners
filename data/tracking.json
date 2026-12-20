@@ -11,17 +11,6 @@
     "notes": "Google Analytics click tracking"
   },
   {
-    "domain": "click.linksynergy.com",
-    "type": "tracking",
-    "status": "active",
-    "added_at": "2026-02-20",
-    "source": "internal",
-    "evidence": [
-      "https://www.linksynergy.com/"
-    ],
-    "notes": "LinkShare / Rakuten affiliate tracking"
-  },
-  {
     "domain": "doubleclick.net",
     "type": "tracking",
     "status": "active",
