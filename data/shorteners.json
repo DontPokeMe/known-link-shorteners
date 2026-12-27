@@ -80,6 +80,19 @@
     "notes": "Restored from inactive list (re-probed active)"
   },
   {
+    "domain": "1kb.link",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-12-27",
+    "source": "internal",
+    "evidence": [
+      "https://raw.githubusercontent.com/PeterDaveHello/url-shorteners/master/list",
+      "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/urlshortener-onlydomains.txt",
+      "https://raw.githubusercontent.com/timleland/url-shorteners/master/list.txt"
+    ],
+    "notes": "Auto-ingested: 2 model(s) agree on shortener (confidence 0.90, models: llama3.1:8b, qwen2.5:7b). Pending human review."
+  },
+  {
     "domain": "1kh.de",
     "type": "shortener",
     "status": "active",
@@ -6996,17 +7009,6 @@
     "notes": "Restored from inactive list (re-probed active)"
   },
   {
-    "domain": "jz.rs",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-02-20",
-    "source": "internal",
-    "evidence": [
-      "https://github.com/PeterDaveHello/url-shorteners"
-    ],
-    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
-  },
-  {
     "domain": "k-p.li",
     "type": "shortener",
     "status": "active",
@@ -11057,17 +11059,6 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
-    "domain": "relink.asia",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-10-01",
-    "source": "internal",
-    "evidence": [
-      "https://github.com/DontPokeMe/known-link-shorteners"
-    ],
-    "notes": "Restored from inactive list (re-probed active)"
-  },
-  {
     "domain": "relink.fr",
     "type": "shortener",
     "status": "active",
@@ -12104,17 +12095,6 @@
     ]
   },
   {
-    "domain": "shorturl.asia",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-09-01",
-    "source": "internal",
-    "evidence": [
-      "https://github.com/DontPokeMe/known-link-shorteners"
-    ],
-    "notes": "Restored from inactive list (re-probed active)"
-  },
-  {
     "domain": "shorturl.at",
     "type": "shortener",
     "status": "active",
@@ -12315,17 +12295,6 @@
   },
   {
     "domain": "siteco.re",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-02-20",
-    "source": "internal",
-    "evidence": [
-      "https://github.com/PeterDaveHello/url-shorteners"
-    ],
-    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
-  },
-  {
-    "domain": "sk.in.rs",
     "type": "shortener",
     "status": "active",
     "added_at": "2026-02-20",
@@ -13781,6 +13750,19 @@
       "https://github.com/DontPokeMe/known-link-shorteners"
     ],
     "notes": "Restored from inactive list (re-probed 200)"
+  },
+  {
+    "domain": "tiny123.com",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-12-27",
+    "source": "internal",
+    "evidence": [
+      "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/urlshortener-onlydomains.txt",
+      "https://raw.githubusercontent.com/sambokai/ShortURL-Services-List/master/shorturl-services-list.csv",
+      "https://raw.githubusercontent.com/timleland/url-shorteners/master/list.txt"
+    ],
+    "notes": "Auto-ingested: 2 model(s) agree on shortener (confidence 0.85, models: llama3.1:8b, qwen2.5:7b). Pending human review."
   },
   {
     "domain": "tinyarro.ws",
@@ -16322,6 +16304,19 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
+    "domain": "yfrog.com",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-12-27",
+    "source": "internal",
+    "evidence": [
+      "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/urlshortener-onlydomains.txt",
+      "https://raw.githubusercontent.com/sambokai/ShortURL-Services-List/master/shorturl-services-list.csv",
+      "https://raw.githubusercontent.com/timleland/url-shorteners/master/list.txt"
+    ],
+    "notes": "Auto-ingested: 2 model(s) agree on shortener (confidence 0.90, models: llama3.1:8b, qwen2.5:7b). Pending human review."
+  },
+  {
     "domain": "yhoo.it",
     "type": "shortener",
     "status": "active",
@@ -16567,6 +16562,19 @@
     "source": "internal",
     "evidence": [
       "https://raw.githubusercontent.com/boutetnico/url-shorteners/master/list.txt",
+      "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/urlshortener-onlydomains.txt",
+      "https://raw.githubusercontent.com/sambokai/ShortURL-Services-List/master/shorturl-services-list.csv",
+      "https://raw.githubusercontent.com/timleland/url-shorteners/master/list.txt"
+    ],
+    "notes": "Auto-ingested: 2 model(s) agree on shortener (confidence 0.85, models: llama3.1:8b, qwen2.5:7b). Pending human review."
+  },
+  {
+    "domain": "zipmyurl.com",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-12-27",
+    "source": "internal",
+    "evidence": [
       "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/urlshortener-onlydomains.txt",
       "https://raw.githubusercontent.com/sambokai/ShortURL-Services-List/master/shorturl-services-list.csv",
       "https://raw.githubusercontent.com/timleland/url-shorteners/master/list.txt"

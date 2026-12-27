@@ -9,6 +9,7 @@
 12ne.ws
 17mimei.club
 1ea.ir
+1kb.link
 1kh.de
 1un.fr
 1url.cz
@@ -629,7 +630,6 @@ jkf.lv
 jnfusa.org
 jp.rog.gg
 jpeg.ly
-jz.rs
 k-p.li
 kas.pr
 kask.us
@@ -994,7 +994,6 @@ ref.trade.re
 refini.tv
 regmovi.es
 reline.cc
-relink.asia
 relink.fr
 rem.ax
 renew.ge
@@ -1088,7 +1087,6 @@ shorter.me
 shortlinks.co.uk
 shortna.me
 shorturl.ae
-shorturl.asia
 shorturl.at
 shorturl.com
 shorturl.gg
@@ -1107,7 +1105,6 @@ sinourl.tw
 sinyi.in
 siriusxm.us
 siteco.re
-sk.in.rs
 skimmth.is
 skl.sh
 skr.rs
@@ -1236,6 +1233,7 @@ tiny.lt
 tiny.ms
 tiny.one
 tiny.pl
+tiny123.com
 tinyarro.ws
 tinylink.net
 tinyurl.com
@@ -1460,6 +1458,7 @@ yaso.su
 yelp.to
 yep.it
 yex.tt
+yfrog.com
 yhoo.it
 yip.su
 yji.tw
@@ -1482,6 +1481,7 @@ zeep.ly
 zi.ma
 ziadi.co
 zip.net
+zipmyurl.com
 zipurl.fr
 zln.do
 zlnk.com

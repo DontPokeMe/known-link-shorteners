@@ -455,6 +455,18 @@
     "notes": "HTTP 404"
   },
   {
+    "domain": "jz.rs",
+    "origin": "shortener",
+    "last_status": "403",
+    "last_checked_at": "2026-12-27",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+  },
+  {
     "domain": "kko.to",
     "origin": "shortener",
     "last_status": "403",
@@ -793,6 +805,18 @@
     "notes": "httpsconnectionpool(host='reduced.to', port=443): max retries exceeded with url: / (caused by nameresolutionerror(\"httpsconnection(host='reduced.to', port=443): failed to resolve 'reduced.to' ([errno"
   },
   {
+    "domain": "relink.asia",
+    "origin": "shortener",
+    "last_status": "403",
+    "last_checked_at": "2026-12-27",
+    "added_at": "2026-10-01",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/DontPokeMe/known-link-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
+  },
+  {
     "domain": "risu.io",
     "origin": "shortener",
     "last_status": "403",
@@ -924,6 +948,18 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
+    "domain": "shorturl.asia",
+    "origin": "shortener",
+    "last_status": "403",
+    "last_checked_at": "2026-12-27",
+    "added_at": "2026-09-01",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/DontPokeMe/known-link-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
+  },
+  {
     "domain": "shp.ee",
     "origin": "shortener",
     "last_status": "404",
@@ -979,6 +1015,18 @@
     "last_status": "404",
     "last_checked_at": "2026-12-01",
     "notes": "HTTP 404"
+  },
+  {
+    "domain": "sk.in.rs",
+    "origin": "shortener",
+    "last_status": "403",
+    "last_checked_at": "2026-12-27",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
     "domain": "smlk.es",
