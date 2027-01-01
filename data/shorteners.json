@@ -93,7 +93,7 @@
     "notes": "Auto-ingested: 2 model(s) agree on shortener (confidence 0.90, models: llama3.1:8b, qwen2.5:7b). Pending human review."
   },
   {
-    "domain": "1kh.de",
+    "domain": "1o2.ir",
     "type": "shortener",
     "status": "active",
     "added_at": "2026-02-20",
@@ -101,7 +101,7 @@
     "evidence": [
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
-    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+    "notes": "Restored from inactive list (re-probed active)"
   },
   {
     "domain": "1un.fr",
@@ -1252,17 +1252,6 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
-    "domain": "amzn.pw",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-02-20",
-    "source": "internal",
-    "evidence": [
-      "https://github.com/PeterDaveHello/url-shorteners"
-    ],
-    "notes": "HTTP 403"
-  },
-  {
     "domain": "amzn.to",
     "type": "shortener",
     "status": "active",
@@ -1956,6 +1945,17 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
+    "domain": "bit.do",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://bit.do/"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
+  },
+  {
     "domain": "bit.ly",
     "type": "shortener",
     "status": "active",
@@ -2177,6 +2177,17 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+  },
+  {
+    "domain": "bom.so",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
   },
   {
     "domain": "bonap.it",
@@ -3379,6 +3390,17 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
+    "domain": "ctbc.tw",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2027-01-01",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/DontPokeMe/known-link-shorteners"
+    ],
+    "notes": "HTTP 404"
+  },
+  {
     "domain": "ctfl.io",
     "type": "shortener",
     "status": "active",
@@ -3892,6 +3914,17 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+  },
+  {
+    "domain": "dopice.sk",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2027-01-01",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/DontPokeMe/known-link-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
   },
   {
     "domain": "dpmd.ai",
@@ -4476,6 +4509,17 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
+    "domain": "fal.cn",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
+  },
+  {
     "domain": "fam.ag",
     "type": "shortener",
     "status": "active",
@@ -4562,28 +4606,6 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
-  },
-  {
-    "domain": "fb.me",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-02-20",
-    "source": "internal",
-    "evidence": [
-      "https://developers.facebook.com/docs/sharing/reference/share-dialog"
-    ],
-    "notes": "Facebook short links"
-  },
-  {
-    "domain": "fb.watch",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-02-20",
-    "source": "internal",
-    "evidence": [
-      "https://www.facebook.com/"
-    ],
-    "notes": "Facebook Watch video short links"
   },
   {
     "domain": "fbstw.link",
@@ -7009,6 +7031,17 @@
     "notes": "Restored from inactive list (re-probed active)"
   },
   {
+    "domain": "jz.rs",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
+  },
+  {
     "domain": "k-p.li",
     "type": "shortener",
     "status": "active",
@@ -7120,17 +7153,6 @@
   },
   {
     "domain": "kham.tw",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-02-20",
-    "source": "internal",
-    "evidence": [
-      "https://github.com/PeterDaveHello/url-shorteners"
-    ],
-    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
-  },
-  {
-    "domain": "kings.tn",
     "type": "shortener",
     "status": "active",
     "added_at": "2026-02-20",
@@ -8281,17 +8303,6 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "Restored from inactive list (re-probed active)"
-  },
-  {
-    "domain": "m.me",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-02-20",
-    "source": "internal",
-    "evidence": [
-      "https://github.com/PeterDaveHello/url-shorteners"
-    ],
-    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
     "domain": "m.tb.cn",
@@ -10184,6 +10195,17 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
+    "domain": "petrobr.as",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
+  },
+  {
     "domain": "pew.org",
     "type": "shortener",
     "status": "active",
@@ -10868,6 +10890,17 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
+    "domain": "rdcu.be",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Auto-demoted after 3 consecutive months of review (202)"
+  },
+  {
     "domain": "read.bi",
     "type": "shortener",
     "status": "active",
@@ -10987,7 +11020,9 @@
     "evidence": [
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
-    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+    "notes": "Known Shortener - PeterDaveHello List (Sept 2025)",
+    "software": "yourls",
+    "hosting": "self-hosted"
   },
   {
     "domain": "redsto.ne",
@@ -11013,6 +11048,19 @@
       "https://raw.githubusercontent.com/timleland/url-shorteners/master/list.txt"
     ],
     "notes": "Auto-ingested: 2 model(s) agree on shortener (confidence 0.85, models: llama3.1:8b, qwen2.5:7b). Pending human review."
+  },
+  {
+    "domain": "reduced.to",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2027-01-01",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/DontPokeMe/known-link-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)",
+    "software": "reduced-to",
+    "hosting": "managed"
   },
   {
     "domain": "ref.trade.re",
@@ -11057,6 +11105,17 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+  },
+  {
+    "domain": "relink.asia",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-10-01",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/DontPokeMe/known-link-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
   },
   {
     "domain": "relink.fr",
@@ -12015,17 +12074,6 @@
     "notes": "Auto-ingested: 2 model(s) agree on shortener (confidence 0.95, models: llama3.1:8b, qwen2.5:7b). Pending human review."
   },
   {
-    "domain": "shorten-url.com",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-02-20",
-    "source": "internal",
-    "evidence": [
-      "https://shorten-url.com/"
-    ],
-    "notes": "Feature rich multi-language service; also lyn.bz domain"
-  },
-  {
     "domain": "shorten.ee",
     "type": "shortener",
     "status": "active",
@@ -12093,6 +12141,17 @@
     "evidence": [
       "https://github.com/DontPokeMe/known-link-shorteners"
     ]
+  },
+  {
+    "domain": "shorturl.asia",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-09-01",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/DontPokeMe/known-link-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
   },
   {
     "domain": "shorturl.at",
@@ -12164,20 +12223,6 @@
     "notes": "Auto-ingested: 2 model(s) agree on shortener (confidence 0.90, models: llama3.1:8b, qwen2.5:7b). Pending human review."
   },
   {
-    "domain": "shrt.in",
-    "type": "shortener",
-    "status": "active",
-    "added_at": "2026-11-22",
-    "source": "internal",
-    "evidence": [
-      "https://raw.githubusercontent.com/boutetnico/url-shorteners/master/list.txt",
-      "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/urlshortener-onlydomains.txt",
-      "https://raw.githubusercontent.com/sambokai/ShortURL-Services-List/master/shorturl-services-list.csv",
-      "https://raw.githubusercontent.com/timleland/url-shorteners/master/list.txt"
-    ],
-    "notes": "Auto-ingested: 2 model(s) agree on shortener (confidence 0.90, models: llama3.1:8b, qwen2.5:7b). Pending human review."
-  },
-  {
     "domain": "shrtco.de",
     "type": "shortener",
     "status": "active",
@@ -12213,6 +12258,17 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+  },
+  {
+    "domain": "sht.moe",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Auto-demoted after 3 consecutive months of review (530)"
   },
   {
     "domain": "shutr.bz",
@@ -12261,6 +12317,17 @@
     "notes": "httpsconnectionpool(host='simpleurl.co', port=443): max retries exceeded with url: / (caused by nameresolutionerror(\"httpsconnection(host='simpleurl.co', port=443): failed to resolve 'simpleurl.co' (["
   },
   {
+    "domain": "sincere.ly",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Auto-demoted after 3 consecutive months of review (timeout)"
+  },
+  {
     "domain": "sinourl.tw",
     "type": "shortener",
     "status": "active",
@@ -12270,6 +12337,17 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+  },
+  {
+    "domain": "sinyi.biz",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2027-01-01",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/DontPokeMe/known-link-shorteners"
+    ],
+    "notes": "HTTP 404"
   },
   {
     "domain": "sinyi.in",
@@ -12303,6 +12381,17 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+  },
+  {
+    "domain": "sk.in.rs",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
   },
   {
     "domain": "skimmth.is",
@@ -12653,6 +12742,17 @@
       "https://github.com/PeterDaveHello/url-shorteners"
     ],
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
+  },
+  {
+    "domain": "soo.gd",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://soo.gd/"
+    ],
+    "notes": "Auto-demoted after 3 consecutive months of review (timeout)"
   },
   {
     "domain": "sor.bz",
@@ -14909,6 +15009,20 @@
     "notes": "Known Shortener - PeterDaveHello List (Sept 2025)"
   },
   {
+    "domain": "urlin.it",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-10-18",
+    "source": "internal",
+    "evidence": [
+      "https://raw.githubusercontent.com/boutetnico/url-shorteners/master/list.txt",
+      "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/urlshortener-onlydomains.txt",
+      "https://raw.githubusercontent.com/sambokai/ShortURL-Services-List/master/shorturl-services-list.csv",
+      "https://raw.githubusercontent.com/timleland/url-shorteners/master/list.txt"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
+  },
+  {
     "domain": "urlkr.com",
     "type": "shortener",
     "status": "active",
@@ -16432,6 +16546,17 @@
     ],
     "software": "shlink",
     "hosting": "self-hosted"
+  },
+  {
+    "domain": "yun.ir",
+    "type": "shortener",
+    "status": "active",
+    "added_at": "2026-02-20",
+    "source": "internal",
+    "evidence": [
+      "https://github.com/PeterDaveHello/url-shorteners"
+    ],
+    "notes": "Restored from inactive list (re-probed active)"
   },
   {
     "domain": "z23.ru",
